@@ -1,0 +1,9 @@
+*.class
+*.log
+bin/
+out/
+target/
+.idea/
+.vscode/
+.DS_Store
+.env
